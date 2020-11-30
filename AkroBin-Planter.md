@@ -45,7 +45,7 @@ Be sure to heat the bin without the bin lids so that they don't overheat.
 * The AkroBin will gently straighten out and the lids will lie flat on their own.
 
 ### Recommended use
-The Kratky planter is designed to be used with soil-filled netpots.
+This Kratky planter is ideal for used with soil-filled netpots.
 Soil has marvelous properties: it keeps out bugs, protects the root/stem junction, and 
 provideds just the right moisture/air gradient that plants love.
 The netpots will be slightly above the nutrients, so we'll need
@@ -62,3 +62,5 @@ Watch your plants sprout within two weeks. The moist soil will gradually dry
 until the seeds are happy enough to germinate. The soil will feed them enough.
 Eventually, roots will grow down to the nutrients.
 
+NOTE: Soil isn't a requirement. This planter will take any Kratky plant
+whose roots reach the nutrients.

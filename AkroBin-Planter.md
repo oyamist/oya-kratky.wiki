@@ -5,7 +5,7 @@
 <a href="https://raw.githubusercontent.com/oyamist/oya-kratky/master/img/AkroSide.jpg"><img
   src="https://raw.githubusercontent.com/oyamist/oya-kratky/master/img/AkroSide.jpg" height=200px></a>
 
-Create a Kratky hydroponics planter using an Akro Mills AkroBin #30234 utility storage bin.
+Create a [Kratky hydroponics](https://en.wikipedia.org/wiki/Kratky_method) planter using an Akro Mills AkroBin #30234 utility storage bin.
 This planter accommodates up to three 3" (76mm) netpots and holds about 2 quarts/liters of nutrients,
 allowing your plants to germinate and grow to baby greens within a single container.
 

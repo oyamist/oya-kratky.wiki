@@ -14,7 +14,7 @@ allowing your plants to germinate and grow to baby greens within a single contai
 * AkroBin #30234 utility bin (15x5x5"). Black is the cheapest color. Lighter colors let you detect fungus gnats if present. Don't use white--you may get algae.
 * 3D printer for lids and front cover. Designs tested using Prusa i3 MK3S with 0.6mm nozzle.
 * Hot air gun or hair dryer.
-* Three 3" (76mm) Netpots (tested with [CZ All Star Round Heavy Duty Cups](https://amazon.com/gp/product/B073WJFZNB)
+* Three 3" (76mm) Netpots (design was tested with [CZ All Star Round Heavy Duty Cups](https://amazon.com/gp/product/B073WJFZNB))
 * Hydroponic nutrients
 * Sterililzed or solarized soil
 * Cotton twine for wicking

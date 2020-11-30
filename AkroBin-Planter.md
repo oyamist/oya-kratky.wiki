@@ -53,10 +53,12 @@ a way to bring moisture into the netpot as long as the plant roots
 can't reach the nutrients on their own.
 
 * Attach two lengths of cotton twine to the netpot.
+* (Optional) snap netpot into [netpot rim](https://github.com/oyamist/oya-kratky/blob/master/stl/NetpotRim.stl)  
 * Add moist soil to netpot
 * Add three seeds
 * Put netpot in planter so that all four strands of twine get wet
 * Cover netpot with a clear plastic dome. Takeout containers work great but may need to be trimmed to fit.
+* (Optional) Use [dome base](https://github.com/oyamist/oya-kratky/blob/master/stl/DomeBase.stl) adapter for clear plastic container.
 
 Watch your plants sprout within two weeks. The moist soil will gradually dry
 until the seeds are happy enough to germinate. The soil will feed them enough.

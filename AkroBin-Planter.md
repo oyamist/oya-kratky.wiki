@@ -36,6 +36,8 @@ Print the following:
 
 ### Assembly
 **IMPORTANT!** AkroBins are not square. They are slightly bowed during manufacture.
+Because of this, the bin lids will tend to pop up and not fit exactly on
+an off-the-shelf AkroBin. You'll need to tune them up to fit exactly.
 
 * Use a heat gun or hair dryer to soften the back of the AkroBin.
 Be sure to heat the bin without the bin lids so that they don't overheat.
@@ -44,14 +46,17 @@ Be sure to heat the bin without the bin lids so that they don't overheat.
 
 ### Recommended use
 The Kratky planter is designed to be used with soil-filled netpots.
+Soil has marvelous properties: it keeps out bugs, protects the root/stem junction, and 
+provideds just the right moisture/air gradient that plants love.
 The netpots will be slightly above the nutrients, so we'll need
-a way to bring moisture into the netpot.
+a way to bring moisture into the netpot as long as the plant roots
+can't reach the nutrients on their own.
 
 * Attach two lengths of cotton twine to the netpot.
 * Add moist soil to netpot
 * Add three seeds
-* Cover netpot with a clear plastic dome. Takeout containers work great but may need to be trimmed to fit.
 * Put netpot in planter so that all four strands of twine get wet
+* Cover netpot with a clear plastic dome. Takeout containers work great but may need to be trimmed to fit.
 
 Watch your plants sprout within two weeks. The moist soil will gradually dry
 until the seeds are happy enough to germinate. The soil will feed them enough.

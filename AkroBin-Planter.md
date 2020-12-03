@@ -66,3 +66,13 @@ Eventually, roots will grow down to the nutrients.
 
 NOTE: Soil isn't a requirement. This planter will take any Kratky plant
 whose roots reach the nutrients.
+
+### Miscellaneous
+
+AkroBins are industrial storage bins. 
+They are not FDA certified for food safety. 
+However, AkroBins are made of HDPE/PP blend. 
+HDPE is commonly used for long-term food-grade packaging. 
+As a precaution, wash out the container thoroughly
+then soak it in water for a few days to leach out any questiounable
+solvents. Discard the soak water.

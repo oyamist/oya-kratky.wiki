@@ -1,5 +1,3 @@
-# Hydro Bed
-
 Built to last for decades, this south-facing raised bed for 
 hydroponic planter buckets is sturdy and 
 shields the buckets from the heat of direct sun. The raised bed is up and

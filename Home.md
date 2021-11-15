@@ -1,3 +1,4 @@
 Welcome to the oya-kratky wiki!
 
-[[AkroBin Planter]]
+* [[AkroBin Planter]]
+* [[Hydro Bed Planter]]
